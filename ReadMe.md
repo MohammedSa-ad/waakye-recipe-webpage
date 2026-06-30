@@ -1,6 +1,6 @@
 # Simple Waakye Recipe
 
-This is a simple Recipe page developed using HTML and CSS.This recipe is about a Ghanaian dish called Waakye whis being prepared using rice and beans, sorghum leaves etc.
+This is a simple Recipe page developed using HTML and CSS.This recipe is about a Ghanaian dish called Waakye which is being prepared using rice and beans, sorghum leaves etc.
 
 ## What You will find
 
